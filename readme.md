@@ -1,6 +1,6 @@
 # Practo–upGrad Business Analytics Internship
 
-This repository contains the work completed by **Chelsa Mariam John** during a business analytics internship under Practo and upGrad. The project explores cardiovascular health indicators and uses exploratory data analysis (EDA) to identify factors associated with heart disease or heart attacks.
+This repository contains the work completed during a business analytics internship under Practo and upGrad. The project explores cardiovascular health indicators and uses exploratory data analysis (EDA) to identify factors associated with heart disease or heart attacks.
 
 ## Project Overview
 
@@ -77,11 +77,3 @@ Jupyter Notebook or JupyterLab is required to open and run the `.ipynb` files.
    ```
 
 5. Open an analysis notebook and place the dataset referenced as `heart_disease_health_indicators.csv` in the project directory if it is not already available.
-
-## Dataset
-
-The notebooks reference a file named `heart_disease_health_indicators.csv`. The CSV is not included in this repository, so update the `pd.read_csv(...)` path in the notebook to match the location of the dataset on your system.
-
-## Author
-
-**Chelsa Mariam John**
